@@ -26,8 +26,9 @@ The program takes a CSV file as input and displays:
 
 ---
 
-## 🚀 Installation
+## Installation
 
-1. Clone this repository to your local machine:
-   ```bash
-   git clone [https://github.com/parvshah-1703/Pandas_cleaning.git](https://github.com/parvshah-1703/Pandas_cleaning.git)
+Clone this repository to your local machine using the following command:
+
+```bash
+git clone [https://github.com/parvshah-1703/Pandas_cleaning.git](https://github.com/parvshah-1703/Pandas_cleaning.git)
