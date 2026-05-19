@@ -5,13 +5,13 @@ This project is a simple Python-based CSV Data Cleaning Tool built using Pandas.
 * ✅ Removing duplicate rows
 * ✅ Handling missing values
 * ✅ Dropping columns with more than 60% missing data
-* ✅ Filling numerical missing values using median
+* ✅ Filling numerical missing values using the median
 * ✅ Removing incomplete rows
 * ✅ Resetting dataset indexing after cleaning
 
 The program takes a CSV file as input and displays:
-1. Dataset after duplicate removal
-2. Final cleaned dataset
+1. The dataset after duplicate removal
+2. The final cleaned dataset
 
 ## 🔧 Technologies Used
 * Python
@@ -26,7 +26,7 @@ The program takes a CSV file as input and displays:
 
 ---
 
-## Installation
+## 🚀 Installation
 
 Clone this repository to your local machine using the following command:
 
